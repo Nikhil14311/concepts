@@ -12,7 +12,8 @@
 // import Api from "./Api";
 // import Offline from "./concepts/function/Offline";
 
-import Timer from "./concepts/function/Timer";
+import LifeCycle from "./concepts/class/LifeCycle";
+// import Timer from "./concepts/function/Timer";
 
 // import Table from "./concepts/function/Table";
 
@@ -38,7 +39,8 @@ const App = () => {
       {/* <Offline /> */}
       {/* <Recursive /> */}
       {/* <Table /> */}
-      <Timer />
+      {/* <Timer /> */}
+      <LifeCycle />
     </div>
   );
 };
