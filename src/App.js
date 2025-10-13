@@ -12,7 +12,18 @@
 // import Api from "./Api";
 // import Offline from "./concepts/function/Offline";
 
-import LifeCycle from "./concepts/class/LifeCycle";
+// import ProfilerComp from "./concepts/function/Profiler";
+// import { useContext, useState } from "react";
+// import Theme, { UserContext } from "./concepts/function/Theme";
+
+// import HOC from "./concepts/class/HOC";
+// import FarwordRef from "./concepts/function/FarwordRef";
+
+// import DropDown from "./concepts/function/DropDown";
+
+// import ChildComp from "./concepts/class/ChildrenComp";
+// import ClassComp from "./concepts/class/Class";
+// import LifeCycle from "./concepts/class/LifeCycle";
 // import Timer from "./concepts/function/Timer";
 
 // import Table from "./concepts/function/Table";
@@ -22,6 +33,7 @@ import LifeCycle from "./concepts/class/LifeCycle";
 // const Logger = withLogger(Details);
 
 const App = () => {
+  // const [theme, setTheme] = useState("white");
   return (
     <div>
       {/* <LifeCycle /> */}
@@ -40,19 +52,51 @@ const App = () => {
       {/* <Recursive /> */}
       {/* <Table /> */}
       {/* <Timer /> */}
-      <LifeCycle />
+      {/* <LifeCycle /> */}
+      {/* <ClassComp /> */}
+      {/* <ChildComp /> */}
+      {/* <DropDown /> */}
+      {/* <HOC /> */}
+      {/* <FarwordRef /> */}
+      {/* <ProfilerComp /> */}
     </div>
+    // <UserContext.Provider value={{ theme, setTheme }}>
+    //   <Theme />
+    //   <ChildComp />
+    // </UserContext.Provider>
   );
 };
 
 export default App;
 
-// function Details({ name, age, dob }) {
+// // function Details({ name, age, dob }) {
+// //   return (
+// //     <>
+// //       <p>{name}</p>
+// //       <p>{age}</p>
+// //       <p>{dob}</p>
+// //     </>
+// //   );
+// // }
+
+// export const ChildComp = () => {
+//   const { theme } = useContext(UserContext);
+//   const darkTheme = {
+//     backgroundColor: "#000000",
+//     color: "#FFFFFF",
+//     height: "50vh",
+//     width: "100%",
+//   };
+//   const lightTheme = {
+//     backgroundColor: "#FFFFFF",
+//     color: "#000000",
+//     height: "50vh",
+//     width: "100%",
+//   };
+
 //   return (
-//     <>
-//       <p>{name}</p>
-//       <p>{age}</p>
-//       <p>{dob}</p>
-//     </>
+//     <div style={theme === "white" ? { ...lightTheme } : { ...darkTheme }}>
+//       <p>Child Component</p>
+//     </div>
 //   );
-// }
+// };

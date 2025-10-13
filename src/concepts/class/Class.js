@@ -1,27 +1,62 @@
 import React from "react";
-class Class extends React.Component {
-  constructor(props) {
-    super(props);
-    this.state = { count: 0 };
 
-    this.increase = this.increase.bind(this);
+class ClassComp extends React.Component {
+  constructor() {
+    super();
+    this.state = {
+      count: 0,
+    };
+    this.Start = this.Start.bind(this);
+    this.Stop = this.Stop.bind(this);
+    this.Reset = this.Reset.bind(this);
   }
 
-  // Normal method
-  increase() {
-    this.setState({ count: this.state.count + 1 });
+  Start() {
+    clearInterval(this.interval);
+    this.interval = setInterval(() => {
+      this.setState({
+        count: this.state.count + 1,
+      });
+    }, 1000);
+  }
+
+  Stop() {
+    clearInterval(this.interval);
+    this.interval = setInterval(() => {
+      this.setState({
+        count: this.state.count - 1,
+      });
+    }, 1000);
+  }
+
+  Reset() {
+    this.setState({
+      count: 0,
+    });
+    clearInterval(this.interval);
   }
 
   render() {
     console.log("this", this);
     return (
       <div>
-        <p>Count: {this.state.count}</p>
-        {/* ❌ this.increase is undefined when button is clicked */}
-        <button onClick={this.increase}>Increase</button>
+        <ChildComp count={this.state.count} />
+        <button onClick={() => this.Start()}>Start</button>
+        <button onClick={() => this.Stop()}>Stop</button>
+        <button onClick={() => this.Reset()}>Reset</button>
       </div>
     );
   }
 }
 
-export default Class;
+class ChildComp extends React.Component {
+  render() {
+    return (
+      <div>
+        <p>{this.props.count}</p>
+      </div>
+    );
+  }
+}
+
+export default ClassComp;

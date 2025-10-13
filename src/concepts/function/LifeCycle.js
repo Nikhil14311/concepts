@@ -2,10 +2,10 @@ import React, { useEffect, useState } from "react";
 
 const LifeCycle = () => {
   const [username, setUsername] = useState("");
+  console.log("data", useState());
 
   // Mounting Phase
   useEffect(() => {
-    console.log();
     setUsername("Nikhil YT");
   }, []);
 
